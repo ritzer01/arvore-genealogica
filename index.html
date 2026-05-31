@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Árvore Genealógica — Clã Yoriichi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bg-texture"></div>
+
+  <div class="wrap">
+
+    <header class="site-header">
+      <div class="header-ornament">✦</div>
+      <h1>Clã Yoriichi</h1>
+      <p class="header-sub">Árvore Genealógica</p>
+      <div class="header-ornament">✦</div>
+    </header>
+
+    <div class="tree-container">
+
+
+      <div class="generation gen-parents">
+
+        <div class="couple-row">
+
+          <div class="node" data-tooltip="📍 Kanto, Japão|⚔️ Classe Especial">
+            <div class="node-inner">
+              <div class="photo-wrap">
+                <img src="img/hatake.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" alt="Hatake Yoriichi">
+                <div class="photo-fallback">H</div>
+              </div>
+              <div class="node-info">
+                <div class="node-name">Hatake Yoriichi</div>
+                <div class="node-dates">1917 – Atualmente</div>
+              </div>
+            </div>
+            <div class="tooltip"></div>
+          </div>
+
+          <div class="couple-connector"><div class="heart">♡</div></div>
+
+          <div class="node" data-tooltip="📍 Paris, França|⚔️ Classe Especial">
+            <div class="node-inner">
+              <div class="photo-wrap">
+                <img src="img/aurelie.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" alt="Aurélie Bracquemond">
+                <div class="photo-fallback">A</div>
+              </div>
+              <div class="node-info">
+                <div class="node-name">Aurélie Bracquemond</div>
+                <div class="node-dates">1917 – Atualmente</div>
+              </div>
+            </div>
+            <div class="tooltip"></div>
+          </div>
+
+        </div>
+      </div>
+
+      
+      <div class="connector-wrap">
+        <div class="vertical-line top"></div>
+        <div class="horizontal-bar"></div>
+        <div class="stems-row" id="stems-row">
+      
+        </div>
+      </div>
+
+     
+      <div class="generation gen-children">
+        <div class="children-row" id="children-row">
+
+          <div class="node" data-tooltip="📍 Munique, Alemanha|⚔️ Classe A">
+            <div class="node-inner">
+              <div class="photo-wrap">
+                <img src="img/herman.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" alt="Herman">
+                <div class="photo-fallback">H</div>
+              </div>
+              <div class="node-info">
+                <div class="node-name">Herman Bracquemond Yoriichi</div>
+                <div class="node-dates">1933 – Atualmente</div>
+              </div>
+            </div>
+            <div class="tooltip"></div>
+          </div>
+
+          <div class="node" data-tooltip="📍 Paris, França|⚔️ Não-feiticeira">
+            <div class="node-inner">
+              <div class="photo-wrap">
+                <img src="img/suntory.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" alt="Suntory">
+                <div class="photo-fallback">S</div>
+              </div>
+              <div class="node-info">
+                <div class="node-name">Suntory Bracquemond Yoriichi</div>
+                <div class="node-dates">1934 – Atualmente</div>
+              </div>
+            </div>
+            <div class="tooltip"></div>
+          </div>
+
+          <div class="node" data-tooltip="📍 Quioto, Japão|⚔️ Não possui classe">
+            <div class="node-inner">
+              <div class="photo-wrap">
+                <img src="img/eime.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" alt="Eime">
+                <div class="photo-fallback">E</div>
+              </div>
+              <div class="node-info">
+                <div class="node-name">Eime Bracquemond Yoriichi</div>
+                <div class="node-dates">1945 – Atualmente</div>
+              </div>
+            </div>
+            <div class="tooltip"></div>
+          </div>
+
+          <div class="node" data-tooltip="📍 Tokyo, Japão|⚔️ Não possui classe">
+            <div class="node-inner">
+              <div class="photo-wrap">
+                <img src="img/diana.jpg" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" alt="Diana">
+                <div class="photo-fallback">D</div>
+              </div>
+              <div class="node-info">
+                <div class="node-name">Diana Bracquemond Yoriichi Inski</div>
+                <div class="node-dates">1945 – Atualmente</div>
+              </div>
+            </div>
+            <div class="tooltip"></div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="site-footer">Clã Yoriichi &mdash; Arquivo Familiar</footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
